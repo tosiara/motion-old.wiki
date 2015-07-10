@@ -16,3 +16,5 @@ FosWiki & Sourceforge pages , choose from :
  There are 2 mailing lists you can subscribe or read archives.
 
 "Mailiing lists":http://www.lavrsen.dk/foswiki/bin/view/Motion/MailingList
+
+Compile on Ubuntu: https://github.com/tosiara/motion/wiki/Compile-on-Ubuntu
